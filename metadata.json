@@ -1,0 +1,6 @@
+{
+  "name": "Sus Mission",
+  "description": "Offline-first BLE multiplayer party game with secret missions and zero-knowledge privacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
